@@ -1,3 +1,9 @@
 allowBuilds:
   esbuild: true
   '@tailwindcss/oxide': true
+
+# Security fix for a transitive dependency whose parent still requires a
+# vulnerable version. Remove once workbox-build moves to glob >= 14.0.6.
+overrides:
+  # workbox-build depends on glob ^11 (AbortSignal bypass, minimatch DoS)
+  workbox-build>glob: ^14.0.6
