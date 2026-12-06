@@ -11,6 +11,8 @@ updates:
       default-days: 3
     commit-message:
       prefix: '⬆️'
+    reviewers:
+      - 'LoicViennois'
     ignore:
       # Keep @types/node aligned with the Node.js major in mise.toml / package.json
       - dependency-name: '@types/node'
@@ -34,6 +36,8 @@ updates:
       default-days: 3
     commit-message:
       prefix: '⬆️'
+    reviewers:
+      - 'LoicViennois'
     groups:
       github-actions:
         patterns: ['*']
