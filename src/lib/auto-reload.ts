@@ -24,6 +24,8 @@ export function skipAutoReloadPageView(
   if (event.type !== 'pageview' || root.dataset.autoReload === undefined) {
     return event;
   }
+  // Umami, whose script is added by vite.config.ts, may only read it later.
+  window.__wasAutoReload = true;
   delete root.dataset.autoReload;
   return null;
 }
